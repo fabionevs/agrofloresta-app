@@ -1,0 +1,115 @@
+/* For information on how to create your own theme, please see:
+http://ionicframework.com/docs/theming/ */
+
+/* estilo base mais "chamativo" */
+ion-checkbox.cb-hero {
+  --size: 28px;
+  /* aumenta o check */
+  --background: #fff8dc;
+  /* fundo do quadrado (desmarcado) */
+  --background-checked: #ffd95e;
+  /* fundo quando marcado */
+  --border-color: #f0c54a;
+  /* borda desmarcado */
+  --border-color-checked: #e0ad10;
+  /* borda marcado */
+  --checkmark-color: #1a1a1a;
+  /* cor do ✓ */
+  --label-color: #1a1a1a;
+  /* cor do texto */
+  --transition: 150ms ease-in-out;
+
+  /* dá “cara de botão” sem precisar de IonItem */
+  padding: 10px 14px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+}
+
+/* realce quando estiver marcado */
+ion-checkbox.cb-hero.checkbox-checked {
+  box-shadow: 0 4px 16px rgba(255, 193, 7, .35);
+  transform: translateY(-1px);
+}
+
+/* hover / foco (desktop) */
+ion-checkbox.cb-hero:hover,
+ion-checkbox.cb-hero:focus-within {
+  box-shadow: 0 3px 14px rgba(0, 0, 0, .1);
+}
+
+/* estados de validação do Ionic que você já usa */
+ion-checkbox.cb-hero.ion-invalid {
+  --border-color: var(--ion-color-danger, #eb445a);
+  --border-color-checked: var(--ion-color-danger, #eb445a);
+  box-shadow: 0 0 0 3px rgba(235, 68, 90, .15);
+}
+
+ion-checkbox.cb-hero.ion-valid {
+  --border-color: var(--ion-color-success, #2dd36f);
+  --border-color-checked: var(--ion-color-success, #2dd36f);
+}
+
+/* texto de ajuda/erro */
+.cb-hint {
+  margin-top: 6px;
+  font-size: 0.86rem;
+  color: var(--ion-color-danger, #eb445a);
+}
+
+
+:root {
+  --ion-safe-area-top: env(safe-area-inset-top, 0px);
+  --ion-safe-area-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Classe utilitária: aplique no IonContent ou no seu container raiz */
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Garante que o container raiz respeite as barras do sistema */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Classe utilitária pra aplicar no seu contêiner raiz */
+.safe-area {
+  padding-top: calc(var(--ion-safe-area-top) + 10px) !important;
+}
+
+.modal-content {
+  padding-top: calc(var(--ion-safe-area-top) + 20px) !important;
+}
+
+#menu-modal {
+  padding-top: 40px;
+}
+
+
+.em_body_navigation {
+  padding-bottom: calc(var(--ion-safe-area-bottom) + 10px) !important;
+  background-color: #ffffff;
+}
+
+.btn-instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  color: #fff !important;
+  border: none;
+  border-radius: 50px;
+  padding: 5px 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-instagram:hover {
+  filter: brightness(1.1);
+  color: #fff !important;
+}
